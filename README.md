@@ -225,7 +225,26 @@ Possible improvements for future versions include:
 
 ---
 
+
 ## Contributors
 
-- **Narayan Aryal** — [GitHub Profile](https://github.com/2narl)
-- **Prabesh Karki** — [GitHub Profile](https://github.com/prabeshkarki0202-lab)
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/2narl">
+        <img src="https://github.com/2narl.png"
+        width="100px;" alt="Narayan Aryal"/>
+        <br />
+        <b>Narayan Aryal</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/prabeshkarki0202-lab">
+        <img src="https://github.com/prabeshkarki0202-lab.png"
+        width="100px;" alt="Prabesh Karki"/>
+        <br />
+        <b>Prabesh Karki</b>
+      </a>
+    </td>
+  </tr>
+</table>
