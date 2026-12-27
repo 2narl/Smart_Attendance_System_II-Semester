@@ -1,4 +1,4 @@
-# Smart Attendance Management System
+# Smart Attendance Management System.
 
 A console-based **Smart Attendance Management System** developed as a Second Semester project for the **Bachelor of Information Technology (BIT), Purbanchal University, Nepal**.
 
