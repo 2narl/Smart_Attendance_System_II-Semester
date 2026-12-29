@@ -153,7 +153,7 @@ Compile the program with **all required implementation (.cpp) files** and make s
 For example, if all implementation files are under `src/`:
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -Isrc src/*.cpp -o attendance
+g++ -std=c++17 -Wall -Wextra -Iinclude src/*.cpp -o attendance
 ```
 
 Adjust the command if implementation files are stored in other folders. Do not compile header files separately.
