@@ -1,6 +1,6 @@
 # Smart Attendance Management System.
 
-A console-based **Smart Attendance Management System** developed as a Second Semester project for the **Bachelor of Information Technology (BIT), Purbanchal University, Nepal.
+A console-based **Smart Attendance Management System** developed as a Second Semester project for the Bachelor of Information Technology (BIT), Purbanchal University, Nepal.
 
 The system is designed to manage student, teacher, staff, and attendance information through role-based access. It uses C++ and local file storage, so records can be maintained between program runs without requiring an external database server.
 
